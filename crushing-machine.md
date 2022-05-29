@@ -34,7 +34,7 @@
 |3.|Machine should be hygienic|
 |4.|Machine should be user-friendly|
  ### Problem definition version 1.1:-
-<i>Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process,it should be portable and user-friendly<em>
+<i>Design a semi-automatic cup crushing  machine, which is able to do accurate and hygienic crushing process,it should be portable and user-friendly<em>
 ## 1.4 Identify constrains
 <i> Step 1: Prepare a list of design constrains<em>
                                     table 4: Identified constrains
@@ -42,28 +42,108 @@
 |------|----------|
 |1.|Machine should be less weighted|
 |2.|Dimensions 5 cubic ft|
-|3.|Machine should fix at least two caps per minute|
-|4.|One litre bisleri bottle should be capped|
-|5.|Machine should cap one bottle at a time|
-|6.|The machine should work for 3 HRS continuously|
-|7.|Machine should be durable for 8 to 10 uses|
-|8.|It must be made up of non-toxic material|
-|9.|Cost of the machine should be within Rs-4000|
+|3.|Machine should crush at least two cups per minute|
+|4.|Machine should crush one cup at a time |
+|5.|The machine should work for 3 HRS continuously|
+|6.|Machine should be durable for 8 to 10 uses|
+|7.|It must be made up of non-toxic material|
+|8.|Cost of the machine should be within Rs-4000|
 ### Problem definition version 1.2:-
-<i>Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process, it should be portable and user friendly.Machine must not exceed the volume of 5 cubic feets , should be able to cap atleast two bottles (each 1 litre) per minute, budget to build should not exceed Rs. 4000andit should work for 3 hours continuously.<em>
-## 1.5 Establish functions
+<i>Design a semi-automatic cup crushing machine, which is able to do accurate and hygienic capping process, it should be portable and user friendly.Machine must not exceed the volume of 5 cubic feets , should be able to crush cup atleast two cups (each medium or small sized) per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hours continuously.<em>
+## 1.5 Establish functions 
 <i> Step 1: Prepare a list of design functions<em>
                                     table 5: Identified functions
 |Sl.no|Functions|
 |------|--------|
-|1.|Cap the Bottle|
-|2.|Capping is done clean and tightly to ensure safety|
+|1.|crush the cups|
+|2.|built in disposal system|
 |3.|Indicate that process has been completed to the user|
-|4.|Detect the level of liquid in the bottle|
-|5.|Detect the bottle|
-|6.|Hold bottle|
+|4.|Detect the cups|
+|5.|hold the cup|
 ### Problem definition version
-<i>Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process, it should be portable and user-friendly. Machine must not exceed the volume of 5 cubic feet, should be able to cap at least two bottles (each 1 litre) per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hours continuously. Machine should indicate the user after capping process is completed and should not do capping in case if bottle is empty/partially filled.(Detect the level of liquid in the bottle).<em>
+<i><html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Rohit/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Rohit/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-size:12.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:top;
+	white-space:normal;}
+.xl64
+	{font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:top;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#1155CC" vlink="#1155CC">
+
+
+
+I need a crushing maching which can be manual or automatic which   should be portable and the machine should be made up of wood or glass .The   machine's budget should be under 8000 Rs ,weighing under 20KG . Its   configuration should be 2ft by 1ft and it should be able to crush medium and   small sized cups only. It should have an alert system after every crush,with   LED display for monitoring the process and I would love to have a sensor   detection of paper cups if plenty of time is available . I even want a disposal   system so that the I would collect the crushed glasses .
+--
+
+
+
+
+
+
+
+</body>
+
+</html>
+.<em>
 
 
 
