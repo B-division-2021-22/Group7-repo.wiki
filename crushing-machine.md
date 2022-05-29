@@ -1,7 +1,6 @@
 # 1. Problem statement
 ## Need statement:
-   A home food outlet prepares soft drinks and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automating bottle 
-   capping.
+  Our college canteen serves tea and cold drinks in paper cups. Canteen owner wants a crushing machine so that it can provide more space in bins .
 ### 1.1 Question and answer
                                                           table 1: Question and answer
 |Sl.no.|Question|Answer|Objective/ Function/ Constrain|
