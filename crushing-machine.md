@@ -60,90 +60,9 @@
 |3.|Indicate that process has been completed to the user|
 |4.|Detect the cups|
 |5.|hold the cup|
+
 ### Problem definition version
-<i><html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Rohit/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Rohit/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:10.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:Arial;
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl63
-	{font-size:12.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:left;
-	vertical-align:top;
-	white-space:normal;}
-.xl64
-	{font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:left;
-	vertical-align:top;
-	white-space:normal;}
--->
-</style>
-</head>
-
-<body link="#1155CC" vlink="#1155CC">
-
-
-
-I need a crushing maching which can be manual or automatic which   should be portable and the machine should be made up of wood or glass .The   machine's budget should be under 8000 Rs ,weighing under 20KG . Its   configuration should be 2ft by 1ft and it should be able to crush medium and   small sized cups only. It should have an alert system after every crush,with   LED display for monitoring the process and I would love to have a sensor   detection of paper cups if plenty of time is available . I even want a disposal   system so that the I would collect the crushed glasses .
---
-
-
-
-
-
-
-
-</body>
-
-</html>
-.<em>
+<i>I need a crushing maching which can be manual or automatic which   should be portable and the machine should be made up of wood or glass .The   machine's budget should be under 8000 Rs ,weighing under 20KG . Its   configuration should be 2ft by 1ft and it should be able to crush medium and   small sized cups only. It should have an alert system after every crush,with   LED display for monitoring the process and I would love to have a sensor   detection of paper cups if plenty of time is available . I even want a disposal   system so that the I would collect the crushed glasses .<em>
 
 
 
