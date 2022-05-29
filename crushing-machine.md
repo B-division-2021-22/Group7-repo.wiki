@@ -7,13 +7,12 @@
 |------|--------|------|---------------------------|
 |1.|Should the machine be automatic or manual?|The Machine should be semiautomatic|Objective|
 |2.|Machine should be fixed or portable?|The Machine should be portable|Objective|
-|3.|What should be the maximum weight of Machine?|Less than 2kgs|Constrain|
+|3.|What should be the maximum weight of Machine?|Less than 5kgs|Constrain|
 |4.|What should be the Size of Machine?|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|Constrain|
-|5.|How many caps should be fixed per minute?|At least two caps per minute|Constrain|
-|6.|What should be the size of the bottle used?|One litre Bisleri bottle|Constrain|
-|7.|Should the machine be user friendly?|Yes|Objctive|
-|8.|What other features are expected?|It should have a indicator to signal process completion,It must be clean and hygienic,Should sense bottle|Function|
-|9.|How much machine can cost?|Try to make it within Rs 4000|Constrain|
+|5.|What should be the size of the cups used?|small or medium sized cups|Constrain|
+|6.|Should the machine be user friendly?|Yes, that would be better|Objctive|
+|7.|What other features are expected?|It should have a indicator to signal process completion,It must be clean and hygienic,Should sense the cup if possible|Function|
+|8.|How much machine can cost?|Try to make it within Rs 4000|Constrain|
 ## 1.2 Basic survey and requirements
                                                     table 2:Observation from a literature survey
 |Slno.|Observation from Surveys|Requirements|
@@ -21,7 +20,7 @@
 |1.|Weight of the machine|Observation from a literature survey|
 |2.|No of operations|The machine should work fine for at least 8 to 10 attempts|
 |3.|Cost|Machine should be built with minimum budget|
-|4.|No of bottle to be capped|The machine should cap two bottles per minute|
+|4.|No of cups to be crushed |The machine should crush two cups per minute|
 |5.|Materials to be used|Materials used to build, must be non toxic and light weight|
 
 ## 1.3 Identifying Client's Objectives
