@@ -4,7 +4,10 @@
 | Sl.no.|Functions|
 |------|---------|
 |1.|crush the cups|
-|2.||
+|2.|built in disposal system|
+|3.|Indicate that process has been completed to the user|
+|4.|Detect the cups|
+|5.|hold the cup|
 |3.|
 |4.|
 |5.|
