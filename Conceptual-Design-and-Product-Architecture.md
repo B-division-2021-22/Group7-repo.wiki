@@ -3,8 +3,8 @@
                     table 1: List of all the identified functions
 | Sl.no.|Functions|
 |------|---------|
-|1.|
-|2.|
+|1.|crush the cups|
+|2.||
 |3.|
 |4.|
 |5.|
